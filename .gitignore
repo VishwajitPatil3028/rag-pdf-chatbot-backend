@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env files
+.env
+
+# Virtual env
+venv/
+.env/
+
+# Firebase secret file (DO NOT UPLOAD)
+firebase-key.json
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Uploads
+uploads/
+
+# IDE
+.vscode/
+.idea/
