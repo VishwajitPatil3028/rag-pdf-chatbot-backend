@@ -1,6 +1,6 @@
 ## Deployed Backend Base URL:
 
-https://rag-pdf-chatbot-backend-6ath.onrender.com
+https://rag-pdf-chatbot-backend-6ath.onrender.com/docs
 
 # RAG PDF Chatbot Backend
 
